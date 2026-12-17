@@ -1,0 +1,8 @@
+# Input data and generated results are not tracked
+data/
+results/
+.Rhistory
+.RData
+.Rproj.user/
+# Local data locations (see R/00_config.R)
+R/00_local_paths.R
