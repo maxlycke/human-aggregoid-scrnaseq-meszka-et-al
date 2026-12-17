@@ -7,9 +7,10 @@ Analysis code for the single-cell RNA-seq analyses in:
 > Espen Melum, Nikolaj Gadegaard, Stefan Krauss.
 > **Co-aggregation of pre-conditioned cell populations drives controlled lineage bias
 > and formation of gut tube-like structures in human stem cell-based embryo models.**
-> *Communications Biology* (submitted). DOI: [to be added]
+> Manuscript submitted.
 
-Archived version of this code: Zenodo DOI [to be added]
+Code: https://github.com/maxlycke/human-aggregoid-scrnaseq-meszka-et-al  
+Archived version (v1.0.0): https://doi.org/10.5281/zenodo.25361749
 
 The code has two parts:
 
